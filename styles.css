@@ -291,6 +291,22 @@ dd {
   padding: 16px 24px;
 }
 
+.linkedin-link {
+  text-decoration: none;
+}
+
+.linkedin-icon {
+  width: 20px;
+  height: 20px;
+  flex: 0 0 auto;
+  transition: filter 160ms ease, transform 160ms ease;
+}
+
+.linkedin-link:hover .linkedin-icon {
+  filter: brightness(0) invert(1);
+  transform: translate(2px, -2px);
+}
+
 .hero,
 .services,
 .approach {
