@@ -857,6 +857,25 @@ h3 {
   }
 }
 
+@media (min-width: 701px) {
+  body[data-page="home"] {
+    display: flex;
+    min-height: 100svh;
+    flex-direction: column;
+  }
+
+  body[data-page="home"] > main {
+    display: flex;
+    flex: 1 0 auto;
+    flex-direction: column;
+  }
+
+  body[data-page="home"] .hero-home {
+    flex: 1 0 auto;
+    min-height: auto;
+  }
+}
+
 @media (prefers-reduced-motion: reduce) {
   *,
   *::before,
