@@ -1,0 +1,85 @@
+@import url("https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Sora:wght@400;600;700&display=swap");
+
+:root {
+  color-scheme: light;
+  --paper: #f3f8f7;
+  --ink: #101d1d;
+  --text: #2d3b3b;
+  --muted: #606c6b;
+  --sage: #527a7a;
+  --line: #cbd3d2;
+  font-family: "Sora", sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  color: var(--ink);
+  background: var(--paper);
+}
+
+.cms-brandbar {
+  position: sticky;
+  z-index: 10;
+  top: 0;
+  display: grid;
+  grid-template-columns: 210px 1fr auto;
+  min-height: 72px;
+  align-items: center;
+  gap: 24px;
+  padding: 12px 28px;
+  border-bottom: 1px solid var(--line);
+  background: rgba(243, 248, 247, 0.94);
+  backdrop-filter: blur(14px);
+}
+
+.cms-brandbar img {
+  display: block;
+  width: 180px;
+}
+
+.cms-brandbar > span {
+  color: var(--muted);
+  font-size: 14px;
+}
+
+.cms-site-link {
+  color: var(--text);
+  font-size: 13px;
+  text-decoration: none;
+}
+
+.cms-site-link:hover {
+  color: var(--sage);
+}
+
+#nc-root {
+  min-height: calc(100svh - 72px);
+  color: var(--ink);
+  font-family: "Sora", sans-serif;
+}
+
+@media (max-width: 600px) {
+  .cms-brandbar {
+    grid-template-columns: 1fr auto;
+    gap: 8px 16px;
+    padding: 12px 16px;
+  }
+
+  .cms-brandbar img {
+    width: 150px;
+  }
+
+  .cms-brandbar > span {
+    grid-column: 1;
+    grid-row: 2;
+  }
+
+  .cms-site-link {
+    grid-column: 2;
+    grid-row: 1 / span 2;
+  }
+}
