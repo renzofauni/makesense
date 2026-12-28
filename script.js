@@ -2,6 +2,20 @@ const currentPage = document.body.dataset.page;
 const header = document.querySelector(".site-header");
 const nav = document.querySelector(".nav");
 const menuCheckbox = document.querySelector(".menu-checkbox");
+
+const siteFooter = document.createElement("footer");
+siteFooter.className = "site-footer";
+siteFooter.innerHTML = `
+  <p>© ${new Date().getFullYear()} <strong>makesense studio</strong></p>
+  <p>proudly based in aotearoa new zealand</p>
+`;
+const main = document.querySelector("main");
+if (main) {
+  main.insertAdjacentElement("afterend", siteFooter);
+} else {
+  document.body.append(siteFooter);
+}
+
 const motionTargets = [
   ".brand",
   ".nav",

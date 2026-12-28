@@ -32,3 +32,4 @@ The included `vercel.json` enables clean URLs, so `/services` and `/contact` can
 - The site is intentionally static, so there are no paid hosting requirements.
 - The contact form currently uses `mailto:lets@makesense.co.nz`.
 - Brand and decorative SVG assets live in `assets/`.
+- The shared footer is rendered by `script.js` on every page. Include that script on new pages to keep the footer consistent and the copyright year current.

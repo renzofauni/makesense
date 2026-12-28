@@ -839,6 +839,12 @@ h3 {
     flex-direction: column;
   }
 
+  .site-footer {
+    align-items: flex-start;
+    gap: 10px;
+    padding-block: 24px;
+  }
+
   .service-row {
     grid-template-columns: 1fr;
     gap: 18px;
